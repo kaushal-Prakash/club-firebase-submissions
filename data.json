@@ -1,0 +1,1819 @@
+{
+    "success": true,
+    "count": 66,
+    "submissions": [
+        {
+            "id": "xM3IoUggnZRm5K2WAck2",
+            "members": [
+                {
+                    "name": "Udit Narain Tewari",
+                    "usn": "4NI22CS239"
+                },
+                {
+                    "name": "Noor Jindal",
+                    "usn": "4NI22IS2"
+                }
+            ],
+            "teamname": "Krishi Inspiro",
+            "department": "Computer Science and Engineering",
+            "semester": "6",
+            "section": "D",
+            "college": "NIE",
+            "problemStatement": "3",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744034246/submissions/kmtyigpniwtf12uuynlc",
+            "createdAt": "2025-04-07T13:57:28.768Z"
+        },
+        {
+            "id": "nSQj67Y22GmlO1mvMi1m",
+            "members": [
+                {
+                    "name": "Ananth S",
+                    "usn": "4NI24IS013"
+                },
+                {
+                    "name": "Aashman Hegde",
+                    "usn": "4NI24IS001"
+                },
+                {
+                    "name": "Nayan Khantal",
+                    "usn": "4NI24IS116"
+                },
+                {
+                    "name": "Atulya Sambher",
+                    "usn": "4NI24IS029"
+                }
+            ],
+            "teamname": "TrafficMind",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "A",
+            "college": "The National Institute of Engineering, Mysore",
+            "problemStatement": "A3",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744029493/submissions/orokdtmiirrdhij6rfkf",
+            "createdAt": "2025-04-07T12:38:15.529Z"
+        },
+        {
+            "id": "zoDnsREzeZPtrEN2zn1B",
+            "members": [
+                {
+                    "name": "Utkarsh",
+                    "usn": "4NI24EC166"
+                },
+                {
+                    "name": "Vedant",
+                    "usn": "4NI24EC173"
+                },
+                {
+                    "name": "Nishchay",
+                    "usn": "4NI24ME056"
+                },
+                {
+                    "name": "Anshuman",
+                    "usn": "4NI24EE009"
+                }
+            ],
+            "teamname": "Pseudo-Engineers",
+            "department": "Others",
+            "semester": "2",
+            "section": "A",
+            "college": "The National Institute of Engineering",
+            "problemStatement": "W1",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744026434/submissions/kzzlgjkwhx1hrylcu2xl",
+            "createdAt": "2025-04-07T11:47:17.048Z"
+        },
+        {
+            "id": "VinQCIwrNoyfs8yfF7HF",
+            "members": [
+                {
+                    "name": "Achyut Kumar",
+                    "usn": "4ni24is007"
+                },
+                {
+                    "name": "Abhijeet kumar",
+                    "usn": "4ni24is003"
+                },
+                {
+                    "name": "Shardul Sankpal",
+                    "usn": "4ni24cs190"
+                }
+            ],
+            "teamname": "We don't Byte",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "A",
+            "college": "The national institute of engineering",
+            "problemStatement": "1",
+            "location": "South campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744022681/submissions/kg35ighj82nq502llcoh",
+            "createdAt": "2025-04-07T10:44:43.242Z"
+        },
+        {
+            "id": "RBSNOZ2qkYbDT79NX4pH",
+            "members": [
+                {
+                    "name": "Ayush Satpathy",
+                    "usn": "4NI22IS033"
+                },
+                {
+                    "name": "Ananth Prabhu T",
+                    "usn": "4NI22IS019"
+                },
+                {
+                    "name": "Shreedhar A Sherlekar",
+                    "usn": "4NI22IS203"
+                },
+                {
+                    "name": "Shreyas Nagoor",
+                    "usn": "4NI22CS205"
+                }
+            ],
+            "teamname": "HackML",
+            "department": "Information Science and Engineering",
+            "semester": "6",
+            "section": "A",
+            "college": "NIE Mysuru",
+            "problemStatement": "1A",
+            "location": "North Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744021842/submissions/l8ymbvgfskzflnpm4bcx",
+            "createdAt": "2025-04-07T10:30:43.016Z"
+        },
+        {
+            "id": "CmbLuM0SbiMcCHDe44CZ",
+            "members": [
+                {
+                    "name": "Ayush Satpathy",
+                    "usn": "4NI22IS033"
+                },
+                {
+                    "name": "Ananth Prabhu T",
+                    "usn": "4NI22IS019"
+                },
+                {
+                    "name": "Shreedhar A Sherlekar",
+                    "usn": "4NI22IS203"
+                },
+                {
+                    "name": "Shreyas Nagoor",
+                    "usn": "4NI22CS205"
+                }
+            ],
+            "teamname": "HackML",
+            "department": "Information Science and Engineering",
+            "semester": "6",
+            "section": "A",
+            "college": "NIE Mysuru",
+            "problemStatement": "1A",
+            "location": "North Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744021831/submissions/kff0oifwx0u1kmjkga0z",
+            "createdAt": "2025-04-07T10:30:32.713Z"
+        },
+        {
+            "id": "jHOJuyEYONhbVEd30H0j",
+            "members": [
+                {
+                    "name": "Sakshi G",
+                    "usn": "4NI23IS178"
+                },
+                {
+                    "name": "P Supriya",
+                    "usn": "4NI23IS134"
+                },
+                {
+                    "name": "Jyothsnika Madipelli",
+                    "usn": "4NI23CS075"
+                }
+            ],
+            "teamname": "Mihira",
+            "department": "Computer Science and Engineering",
+            "semester": "4",
+            "section": "C",
+            "college": "NIE",
+            "problemStatement": "S2",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744021785/submissions/dfgvs2hba0mtgxhycgoy",
+            "createdAt": "2025-04-07T10:29:46.258Z"
+        },
+        {
+            "id": "F0cAzfY3yCMzl0jnxmcS",
+            "members": [
+                {
+                    "name": "Hasini B",
+                    "usn": "4NI24CS035"
+                },
+                {
+                    "name": "Impana Dechamma",
+                    "usn": "4NI24CI051"
+                },
+                {
+                    "name": "Greeshma CG",
+                    "usn": "4NI24CS069"
+                },
+                {
+                    "name": "Khushi Acharya",
+                    "usn": "4NI24CS098"
+                }
+            ],
+            "teamname": "FactForce",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "NIE North",
+            "problemStatement": "2",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744021770/submissions/y4mfbhnbhzsrmhxz4j59",
+            "createdAt": "2025-04-07T10:29:31.157Z"
+        },
+        {
+            "id": "nfS8BmVpwPnjugISsnfH",
+            "members": [
+                {
+                    "name": "I kh",
+                    "usn": "Jgv"
+                },
+                {
+                    "name": "Hbc",
+                    "usn": "Hbc"
+                }
+            ],
+            "teamname": "Ih",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "Kv",
+            "problemStatement": "Igg",
+            "location": "Jhc",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744021690/submissions/mxjoyvr5hox4hphaniun",
+            "createdAt": "2025-04-07T10:28:10.674Z"
+        },
+        {
+            "id": "YM3pDPJW6cfDYnw9VuLw",
+            "members": [
+                {
+                    "name": "Disha Dechamma",
+                    "usn": "4NI24EE031"
+                },
+                {
+                    "name": "Kannika BG",
+                    "usn": "4NI24EE045"
+                }
+            ],
+            "teamname": "Hustle hub",
+            "department": "Electrical Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "NIE",
+            "problemStatement": "A2",
+            "location": "South campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744021625/submissions/vliah5ypibzsvsnshyou",
+            "createdAt": "2025-04-07T10:27:05.937Z"
+        },
+        {
+            "id": "LmPIKECVzuoltRcjEZOs",
+            "members": [
+                {
+                    "name": "Rohith N R",
+                    "usn": "4NI24IS156"
+                },
+                {
+                    "name": "Rohith S",
+                    "usn": "4NI24IS157"
+                },
+                {
+                    "name": "Sumukha Soorya JA",
+                    "usn": "4NI24IS212"
+                }
+            ],
+            "teamname": "Team Nanda",
+            "department": "Information Science and Engineering",
+            "semester": "1",
+            "section": "C",
+            "college": "NIE",
+            "problemStatement": "Pollution that we can't see",
+            "location": "South Campus ",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744021617/submissions/bcfgwzwfto2mv69iqlxw",
+            "createdAt": "2025-04-07T10:26:59.069Z"
+        },
+        {
+            "id": "rx3neaXCMxf9mZEClyhc",
+            "members": [
+                {
+                    "name": "Saharsh Patil ",
+                    "usn": "4NI23CS180"
+                },
+                {
+                    "name": "Nidhi Kulkarni",
+                    "usn": "4NI23CS180"
+                },
+                {
+                    "name": "Jihaan Jain",
+                    "usn": "4NI23CS073"
+                }
+            ],
+            "teamname": "Bias Busters ",
+            "department": "Computer Science and Engineering",
+            "semester": "4",
+            "section": "B",
+            "college": "NIE",
+            "problemStatement": "A2",
+            "location": "South Campus ",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744021529/submissions/vanmqgtawwwxpkit0hyl",
+            "createdAt": "2025-04-07T10:25:30.695Z"
+        },
+        {
+            "id": "kEq7vlEVr3IPMfsoJb3L",
+            "members": [
+                {
+                    "name": "Poojitha MS",
+                    "usn": "4NI23CS140"
+                },
+                {
+                    "name": "P Rishika",
+                    "usn": "4NI23CS133"
+                },
+                {
+                    "name": "Sanjana S Shetty",
+                    "usn": "4NI23CS187"
+                },
+                {
+                    "name": "Priyanka Pramod Daivagna",
+                    "usn": "4NI23CS157"
+                }
+            ],
+            "teamname": "Algorithm Artisans",
+            "department": "Computer Science and Engineering",
+            "semester": "4",
+            "section": "C",
+            "college": "NIE",
+            "problemStatement": "1",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744021407/submissions/ctf77nlrrrgqqenshmr7",
+            "createdAt": "2025-04-07T10:23:28.068Z"
+        },
+        {
+            "id": "GYqpTxSU9BEPNrv3imRC",
+            "members": [
+                {
+                    "name": "Poojitha MS",
+                    "usn": "4NI23CS140"
+                },
+                {
+                    "name": "P Rishika",
+                    "usn": "4NI23CS133"
+                },
+                {
+                    "name": "Sanjana S Shetty",
+                    "usn": "4NI23CS187"
+                },
+                {
+                    "name": "Priyanka Pramod Daivagna",
+                    "usn": "4NI23CS157"
+                }
+            ],
+            "teamname": "Algorithm Artisans",
+            "department": "Computer Science and Engineering",
+            "semester": "4",
+            "section": "C",
+            "college": "NIE",
+            "problemStatement": "1",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744021373/submissions/cxs14qktkjotlx5ewziz",
+            "createdAt": "2025-04-07T10:22:55.957Z"
+        },
+        {
+            "id": "MURcMbF0RUD99WLiW3RE",
+            "members": [
+                {
+                    "name": "Sinchanaa Sandesh Kumar ",
+                    "usn": "4NI23IS205"
+                },
+                {
+                    "name": "Rishika Kumari ",
+                    "usn": "4NI23IS169"
+                },
+                {
+                    "name": "Rajanna Adhikary ",
+                    "usn": "4NI23IS158"
+                },
+                {
+                    "name": "Sanvi Mahajan",
+                    "usn": "4NI23IS184"
+                }
+            ],
+            "teamname": "EZPARKOURS ",
+            "department": "Information Science and Engineering",
+            "semester": "4",
+            "section": "C",
+            "college": "The National Institute of Engineering ",
+            "problemStatement": "S3",
+            "location": "South Campus ",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744020731/submissions/aaliy6l3f2vwgj2gd9xy",
+            "createdAt": "2025-04-07T10:12:13.453Z"
+        },
+        {
+            "id": "tu97FvkY9QdVg9oHi0U9",
+            "members": [
+                {
+                    "name": "Sinchanaa Sandesh Kumar ",
+                    "usn": "4NI23IS205"
+                },
+                {
+                    "name": "Rishika Kumari ",
+                    "usn": "4NI23IS169"
+                },
+                {
+                    "name": "Rajanna Adhikary ",
+                    "usn": "4NI23IS158"
+                },
+                {
+                    "name": "Sanvi Mahajan",
+                    "usn": "4NI23IS184"
+                }
+            ],
+            "teamname": "EZPARKOURS ",
+            "department": "Information Science and Engineering",
+            "semester": "4",
+            "section": "C",
+            "college": "The National Institute of Engineering ",
+            "problemStatement": "S3",
+            "location": "South Campus ",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744020691/submissions/ql1tnrwknk09kynl6znv",
+            "createdAt": "2025-04-07T10:11:33.019Z"
+        },
+        {
+            "id": "DEFNvRvE6u5jk3Ddqsce",
+            "members": [
+                {
+                    "name": "Namratha M Sherugar",
+                    "usn": "4NI24IS114"
+                },
+                {
+                    "name": "Nishitha R N",
+                    "usn": "4NI24IS119"
+                },
+                {
+                    "name": "Panchami URS S",
+                    "usn": "4NI24IS123"
+                },
+                {
+                    "name": "Lekhana B V",
+                    "usn": "4NI24CS105 "
+                }
+            ],
+            "teamname": "North Campus ",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "B",
+            "college": "National Institute of Engineering ",
+            "problemStatement": "E3",
+            "location": "North Campus ",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744020294/submissions/oql9mobrykxdj2msr3sh",
+            "createdAt": "2025-04-07T10:04:55.700Z"
+        },
+        {
+            "id": "bVdFu4eMLUW27HPHTW0d",
+            "members": [
+                {
+                    "name": "Namratha M Sherugar",
+                    "usn": "4NI24IS114"
+                },
+                {
+                    "name": "Nishitha R N",
+                    "usn": "4NI24IS119"
+                },
+                {
+                    "name": "Panchami URS S",
+                    "usn": "4NI24IS123"
+                },
+                {
+                    "name": "Lekhana B V",
+                    "usn": "4NI24CS105 "
+                }
+            ],
+            "teamname": "North Campus ",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "B",
+            "college": "National Institute of Engineering ",
+            "problemStatement": "E3",
+            "location": "North Campus ",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744020113/submissions/joxwr3dgt9bkqd4ntzmg",
+            "createdAt": "2025-04-07T10:01:54.425Z"
+        },
+        {
+            "id": "BaPGZLarPdRnnfR8xUOw",
+            "members": [
+                {
+                    "name": "Namratha M Sherugar",
+                    "usn": "4NI24IS114"
+                },
+                {
+                    "name": "Nishitha R N",
+                    "usn": "4NI24IS119"
+                },
+                {
+                    "name": "Panchami URS S",
+                    "usn": "4NI24IS123"
+                },
+                {
+                    "name": "Lekhana B V",
+                    "usn": "4NI24CS105 "
+                }
+            ],
+            "teamname": "North Campus ",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "B",
+            "college": "National Institute of Engineering ",
+            "problemStatement": "E3",
+            "location": "North Campus ",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744020096/submissions/xenyjuo2ozzigtthglpt",
+            "createdAt": "2025-04-07T10:01:36.941Z"
+        },
+        {
+            "id": "wQquLqDkywNhzr7xZmCi",
+            "members": [
+                {
+                    "name": "Mayank Rai",
+                    "usn": "4NI24CS116"
+                },
+                {
+                    "name": "Sambhav Roy",
+                    "usn": "4NI24CS182"
+                },
+                {
+                    "name": "Shreshth Baghel",
+                    "usn": "4NI24CS202"
+                },
+                {
+                    "name": "Ritesh Kumar Karn",
+                    "usn": "4NI24CS176"
+                }
+            ],
+            "teamname": "Dancing Burgers",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "B",
+            "college": "The National Institute of Engineering",
+            "problemStatement": "9",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744020047/submissions/lyqjtkuh7nbqamtiv4rf",
+            "createdAt": "2025-04-07T10:00:49.595Z"
+        },
+        {
+            "id": "lGLOckrFKQFvUY9Tg5O6",
+            "members": [
+                {
+                    "name": "Mayank Rai",
+                    "usn": "4NI24CS116"
+                },
+                {
+                    "name": "Sambhav Roy",
+                    "usn": "4NI24CS182"
+                },
+                {
+                    "name": "Shreshth Baghel",
+                    "usn": "4NI24CS202"
+                },
+                {
+                    "name": "Ritesh Kumar Karn",
+                    "usn": "4NI24CS176"
+                }
+            ],
+            "teamname": "Dancing Burgers",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "B",
+            "college": "The National Institute of Engineering",
+            "problemStatement": "9",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744020017/submissions/fivjg4rcrkvzocadecxl",
+            "createdAt": "2025-04-07T10:00:19.569Z"
+        },
+        {
+            "id": "yj9bF4i2JCt8bY2SqgZf",
+            "members": [
+                {
+                    "name": "Issa Ann Reji",
+                    "usn": "4NI23CS070"
+                },
+                {
+                    "name": "Kumari Priti Sinha ",
+                    "usn": "4NI23CS088"
+                },
+                {
+                    "name": "Naik Shraddha Krishna ",
+                    "usn": "4NI23CS117"
+                }
+            ],
+            "teamname": "Bit by Bit",
+            "department": "Computer Science and Engineering",
+            "semester": "4",
+            "section": "B",
+            "college": "The National Institute of Engineering ",
+            "problemStatement": "A1",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744019608/submissions/aafskdnauk22tnyqktpl",
+            "createdAt": "2025-04-07T09:53:30.106Z"
+        },
+        {
+            "id": "JFZr8y3eU8m1Z7pEtj0r",
+            "members": [
+                {
+                    "name": "Issa Ann Reji",
+                    "usn": "4NI23CS070"
+                },
+                {
+                    "name": "Kumari Priti Sinha ",
+                    "usn": "4NI23CS088"
+                },
+                {
+                    "name": "Naik Shraddha Krishna ",
+                    "usn": "4NI23CS117"
+                }
+            ],
+            "teamname": "Bit by Bit",
+            "department": "Computer Science and Engineering",
+            "semester": "4",
+            "section": "B",
+            "college": "The National Institute of Engineering ",
+            "problemStatement": "A1",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744019587/submissions/erljzkl5qq0rphqdultd",
+            "createdAt": "2025-04-07T09:53:09.440Z"
+        },
+        {
+            "id": "tgjuQvJ61EJqmSmc7U0R",
+            "members": [
+                {
+                    "name": "Namratha M Sherugar",
+                    "usn": "4NI24IS114"
+                },
+                {
+                    "name": "Nishitha R N",
+                    "usn": "4NI24IS119"
+                },
+                {
+                    "name": "Panchami URS S",
+                    "usn": "4NI24IS123"
+                },
+                {
+                    "name": "Lekhana B V",
+                    "usn": "4NI24CS105 "
+                }
+            ],
+            "teamname": "North Campus ",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "B",
+            "college": "National Institute of Engineering ",
+            "problemStatement": "E3",
+            "location": "North Campus ",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744019170/submissions/lswoqw56ohwd9y3lbake",
+            "createdAt": "2025-04-07T09:46:11.708Z"
+        },
+        {
+            "id": "X2rxvJmRDoxdZHrIcXoc",
+            "members": [
+                {
+                    "name": "Namratha M Sherugar",
+                    "usn": "4NI24IS114"
+                },
+                {
+                    "name": "Nishitha R N",
+                    "usn": "4NI24IS119"
+                },
+                {
+                    "name": "Panchami URS S",
+                    "usn": "4NI24IS123"
+                },
+                {
+                    "name": "Lekhana B V",
+                    "usn": "4NI24CS105 "
+                }
+            ],
+            "teamname": "North Campus ",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "B",
+            "college": "National Institute of Engineering ",
+            "problemStatement": "E3",
+            "location": "North Campus ",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744019145/submissions/ac9ipl9azuat2tod5elt",
+            "createdAt": "2025-04-07T09:45:47.186Z"
+        },
+        {
+            "id": "7cSJlzbqDoqSK75sgwqb",
+            "members": [
+                {
+                    "name": "Anirudh krishna ",
+                    "usn": "4NI24CS022"
+                },
+                {
+                    "name": "Golla venkata aditya",
+                    "usn": "4NI24CS067"
+                },
+                {
+                    "name": "Brendon Fernandez ",
+                    "usn": "4NI24CS044"
+                },
+                {
+                    "name": "Koushik S",
+                    "usn": "4NI24CS102"
+                }
+            ],
+            "teamname": "Tralalelo tralala ",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "National institute of engineering ",
+            "problemStatement": "9",
+            "location": "South campus ",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744018113/submissions/cqaz3g3t94ycwgzojdow",
+            "createdAt": "2025-04-07T09:28:35.005Z"
+        },
+        {
+            "id": "H0SUY6V3hsy8wAndpinc",
+            "members": [
+                {
+                    "name": "Pranjal D Ravi",
+                    "usn": "4NI24IS137"
+                },
+                {
+                    "name": "Prashanth M",
+                    "usn": "4NI24IS139"
+                },
+                {
+                    "name": "Prajwal S",
+                    "usn": "4NI24IS132"
+                },
+                {
+                    "name": "Kiran B P",
+                    "usn": "4NI24IS083"
+                }
+            ],
+            "teamname": "The Optimizrs",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "B",
+            "college": "NIE",
+            "problemStatement": "ECommerce 2.",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744018112/submissions/lissqagxxihjfi0fkmym",
+            "createdAt": "2025-04-07T09:28:33.866Z"
+        },
+        {
+            "id": "WiIfYQoWRHDcDwzK6c9J",
+            "members": [
+                {
+                    "name": "Anirudh krishna ",
+                    "usn": "4NI24CS022"
+                },
+                {
+                    "name": "Golla venkata aditya",
+                    "usn": "4NI24CS067"
+                },
+                {
+                    "name": "Brendon Fernandez ",
+                    "usn": "4NI24CS044"
+                },
+                {
+                    "name": "Koushik S",
+                    "usn": "4NI24CS102"
+                }
+            ],
+            "teamname": "Tralalelo tralala ",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "National institute of engineering ",
+            "problemStatement": "9",
+            "location": "South campus ",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744018092/submissions/eu95eef48lcmezlyweqe",
+            "createdAt": "2025-04-07T09:28:13.919Z"
+        },
+        {
+            "id": "2Sms3W2LfedAgVQNlwXt",
+            "members": [
+                {
+                    "name": "Aadithya Raghuram M R",
+                    "usn": "4NI24CI001"
+                },
+                {
+                    "name": "Ramcharan Tej S",
+                    "usn": "4NI24CI084"
+                },
+                {
+                    "name": "Rohan Raju Kadolkar",
+                    "usn": "4NI24CI088"
+                },
+                {
+                    "name": "Dimpu K J",
+                    "usn": "4NI24CI040"
+                }
+            ],
+            "teamname": "Flare Dew",
+            "department": "Artificial Intelligence & Machine Learning",
+            "semester": "2",
+            "section": "B",
+            "college": "The National Institute of Engineering",
+            "problemStatement": "A2.\"News or Noise?\"",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744017865/submissions/kszopsyhldmfkgnvuz0x",
+            "createdAt": "2025-04-07T09:24:25.874Z"
+        },
+        {
+            "id": "2z8cs9GHHSa28gr9ZnEk",
+            "members": [
+                {
+                    "name": "Aadithya Raghuram M R",
+                    "usn": "4NI24CI001"
+                },
+                {
+                    "name": "Ramcharan Tej S",
+                    "usn": "4NI24CI084"
+                },
+                {
+                    "name": "Rohan Raju Kadolkar",
+                    "usn": "4NI24CI088"
+                },
+                {
+                    "name": "Dimpu K J",
+                    "usn": "4NI24CI040"
+                }
+            ],
+            "teamname": "Flare Dew",
+            "department": "Artificial Intelligence & Machine Learning",
+            "semester": "2",
+            "section": "B",
+            "college": "The National Institute of Engineering",
+            "problemStatement": "A2.\"News or Noise?\"",
+            "location": "South Campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744017835/submissions/jy8s4a1epdxig5uwvxqh",
+            "createdAt": "2025-04-07T09:23:56.549Z"
+        },
+        {
+            "id": "Bbd2ysd6ARu6opt3qHMC",
+            "members": [
+                {
+                    "name": "K S Mythri",
+                    "usn": "4NI24CS088"
+                },
+                {
+                    "name": "Kavyashree N",
+                    "usn": "4NI24CS096"
+                },
+                {
+                    "name": "Moulya",
+                    "usn": "4NI24CS129"
+                },
+                {
+                    "name": "Harshita v athani",
+                    "usn": "4NI24CS075"
+                }
+            ],
+            "teamname": "control+build",
+            "department": "Computer Science and Engineering",
+            "semester": "2",
+            "section": "A",
+            "college": "THE NATONAL INSTITUTE OF ENGINEERING",
+            "problemStatement": "artificial intelligence and machine learning-3rd",
+            "location": "south campus",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744017199/submissions/u9bzvprajjjk00ztw1th",
+            "createdAt": "2025-04-07T09:13:23.036Z"
+        },
+        {
+            "id": "pE3K85EABqbxLBIGKPXH",
+            "members": [
+                {
+                    "name": "AMRITANSHU SINGH",
+                    "usn": "4NI24CS012"
+                },
+                {
+                    "name": "TANISHQ DHAWAN ",
+                    "usn": "4NI24ME103"
+                },
+                {
+                    "name": "RAHUL PANCHAL ",
+                    "usn": "4NI24CI082"
+                },
+                {
+                    "name": "SHRUTI RAI",
+                    "usn": "4NI24EC145"
+                }
+            ],
+            "teamname": "Tech Brains Killing Konvections (TBKK)",
+            "department": "Computer Science and Engineering",
+            "semester": "2",
+            "section": "A",
+            "college": "THE NATIONAL INSTITUTE OF ENGINEERING ",
+            "problemStatement": "A2",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744015734/submissions/irmsljhhkhf4vgaqgsxn",
+            "createdAt": "2025-04-07T08:48:55.653Z"
+        },
+        {
+            "id": "3NmKmnPYg0zK8gJJfwJd",
+            "members": [
+                {
+                    "name": "Anmol Pathak",
+                    "usn": "4NI24IS017"
+                },
+                {
+                    "name": "Ashmit A Sherigar",
+                    "usn": "4NI24IS026"
+                },
+                {
+                    "name": "Aadya Sharma",
+                    "usn": "4NI24CS003"
+                },
+                {
+                    "name": "Chythra",
+                    "usn": "4NI24CS051"
+                }
+            ],
+            "teamname": "TechPaglu",
+            "department": "Information Science and Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "NIE Mysore",
+            "problemStatement": "S3",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744015579/submissions/yh2lv1jsngtbtrfvhgsn",
+            "createdAt": "2025-04-07T08:46:20.812Z"
+        },
+        {
+            "id": "g8Zm7HXtHvtHPw7V2hbV",
+            "members": [
+                {
+                    "name": "Pranav A Korlahalli",
+                    "usn": "4NI24IS135"
+                },
+                {
+                    "name": "Mohammed Azhan",
+                    "usn": "4NI24IS105"
+                },
+                {
+                    "name": "Likhitha Shree L C",
+                    "usn": "4NI24IS091"
+                }
+            ],
+            "teamname": "SNIPPET SQUAD",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "B",
+            "college": "National Institute Of Engineering,Mysuru",
+            "problemStatement": "5.3",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744015411/submissions/n2btw4a1wryq6ml5fvqp",
+            "createdAt": "2025-04-07T08:43:32.887Z"
+        },
+        {
+            "id": "nbF04nvgeNmSVphl5mWc",
+            "members": [
+                {
+                    "name": "Kavya Nair",
+                    "usn": "4NI24CS095"
+                },
+                {
+                    "name": "N S Panisree Padeswari",
+                    "usn": "4NI24CS132"
+                },
+                {
+                    "name": "Monisha R K",
+                    "usn": "4NI24CS128"
+                },
+                {
+                    "name": "Eaktha M G",
+                    "usn": "4NI24CS064"
+                }
+            ],
+            "teamname": "Trailblazers",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "B",
+            "college": "The National Institute of Engineering",
+            "problemStatement": "E2",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744015189/submissions/uwmwwwfrkjfew7esfigm",
+            "createdAt": "2025-04-07T08:39:51.599Z"
+        },
+        {
+            "id": "9GBtxMNtJyHOwW9ZJw62",
+            "members": [
+                {
+                    "name": "Anmol Pathak",
+                    "usn": "4NI24IS017"
+                },
+                {
+                    "name": "Ashmit A Sherigar",
+                    "usn": "4NI24IS026"
+                },
+                {
+                    "name": "Aadya Sharma",
+                    "usn": "4NI24CS003"
+                }
+            ],
+            "teamname": "TechPaglu",
+            "department": "Information Science and Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "NIE Mysore",
+            "problemStatement": "S3",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744014998/submissions/lh5f3fo7vnk8lttknwdx",
+            "createdAt": "2025-04-07T08:36:39.505Z"
+        },
+        {
+            "id": "7K2oCqp3zwlpWruBTPD2",
+            "members": [
+                {
+                    "name": "SHREYASH DWIVEDI",
+                    "usn": "4NI24IS196"
+                },
+                {
+                    "name": "RAUNAK DUBEY",
+                    "usn": "4NI24CS171"
+                },
+                {
+                    "name": "SHREYAS SJ",
+                    "usn": "4NI24IS194"
+                }
+            ],
+            "teamname": "SHREYASH SJ",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "C",
+            "college": "NIE,MYSURU",
+            "problemStatement": "ECOMMERCE -2ND PROBLEM",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744011881/submissions/elkaded2t3ouu1pfv50h",
+            "createdAt": "2025-04-07T07:44:43.092Z"
+        },
+        {
+            "id": "1UN7xTzMqqeS64HtPQNJ",
+            "members": [
+                {
+                    "name": "Shreya Sinha ",
+                    "usn": "4NI24CS204"
+                },
+                {
+                    "name": "Ved Pranav Das ",
+                    "usn": "4NI24IS231"
+                },
+                {
+                    "name": "Diwakar Sharma Aditya",
+                    "usn": "4NI24CS060"
+                },
+                {
+                    "name": "Varenya Prasad ",
+                    "usn": "4NI24IS228"
+                }
+            ],
+            "teamname": "Binary 100",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "The National institute of engineering ",
+            "problemStatement": "A-2",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744011278/submissions/igil6prxkea3gfycmihj",
+            "createdAt": "2025-04-07T07:34:40.880Z"
+        },
+        {
+            "id": "WbnuAWCqODdj5N0d5rkS",
+            "members": [
+                {
+                    "name": "Ayush Anand",
+                    "usn": "4NI24CS033"
+                },
+                {
+                    "name": "Arjun Agrawal",
+                    "usn": "4NI24CS029"
+                },
+                {
+                    "name": "Ayush Mishra",
+                    "usn": "4NI24IS032"
+                },
+                {
+                    "name": "Sameer Bhardwaj",
+                    "usn": "4NI24CS183"
+                }
+            ],
+            "teamname": "Ani-Males",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "National Institute of Engineering, Mysuru",
+            "problemStatement": "W3",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744010491/submissions/srym1y1vzeexpwyox8ow",
+            "createdAt": "2025-04-07T07:21:34.076Z"
+        },
+        {
+            "id": "ZB9OrU1Hg0iTnVj6BIvC",
+            "members": [
+                {
+                    "name": "Ananth S",
+                    "usn": "4NI24IS013"
+                },
+                {
+                    "name": "Aashman Hegde",
+                    "usn": "4NI24IS001"
+                },
+                {
+                    "name": "Nayan Khantal",
+                    "usn": "4NI24IS116"
+                },
+                {
+                    "name": "Atulya Sambher",
+                    "usn": "4NI24IS029"
+                }
+            ],
+            "teamname": "TrafficMind",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "A",
+            "college": "The National Institute of Engineering, Mysore",
+            "problemStatement": "A3",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744006227/submissions/zmxxcstqtatkgx0l3ak8",
+            "createdAt": "2025-04-07T06:10:29.526Z"
+        },
+        {
+            "id": "G2TkV4NlUSnL2Wiz9hXy",
+            "members": [
+                {
+                    "name": "Harshit Kumar",
+                    "usn": "4NI24CS073"
+                },
+                {
+                    "name": "Vansh Gupta",
+                    "usn": "4NI24IS227"
+                },
+                {
+                    "name": "Shakshi Choudhary",
+                    "usn": "4NI24IS179"
+                },
+                {
+                    "name": "Shalini H",
+                    "usn": "4NI24IS180"
+                }
+            ],
+            "teamname": "Code Red",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "The national Institute of Engineering",
+            "problemStatement": "8002842902",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744005495/submissions/gcezdi7vvg4fn7dmkwfi",
+            "createdAt": "2025-04-07T05:58:15.974Z"
+        },
+        {
+            "id": "oHWhZeQuoAjburvo15qG",
+            "members": [
+                {
+                    "name": "Harshit Kumar",
+                    "usn": "4NI24CS073"
+                },
+                {
+                    "name": "Vansh Gupta",
+                    "usn": "4NI24IS227"
+                },
+                {
+                    "name": "Shakshi Choudhary",
+                    "usn": "4NI24IS179"
+                },
+                {
+                    "name": "Shalini H",
+                    "usn": "4NI24IS180"
+                }
+            ],
+            "teamname": "Code Red",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "The national Institute of Engineering",
+            "problemStatement": "8002842902",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744005471/submissions/fspkxu3cu5j7aqzsp3ko",
+            "createdAt": "2025-04-07T05:57:54.276Z"
+        },
+        {
+            "id": "ZdcwfP9j4ENw1stOs8C4",
+            "members": [
+                {
+                    "name": "Pratham Rampurmath",
+                    "usn": "4NI24CI078"
+                },
+                {
+                    "name": "Harshit M Herkal ",
+                    "usn": "4NI24CS074"
+                },
+                {
+                    "name": "Shreyas A S ",
+                    "usn": "4NI24IS190"
+                },
+                {
+                    "name": "Kartik G",
+                    "usn": "4NI24CI056"
+                }
+            ],
+            "teamname": "QuadNerds",
+            "department": "Computer Science and Engineering",
+            "semester": "2",
+            "section": "A",
+            "college": "The National Institute Of Engineering ",
+            "problemStatement": "AIML - 2 (News or Noise)",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1744001271/submissions/u5uhwli1lqpvcva96f1f",
+            "createdAt": "2025-04-07T04:47:54.195Z"
+        },
+        {
+            "id": "eg1zKq6KZ8O3fsqHUz4J",
+            "members": [
+                {
+                    "name": "Nishit prakash",
+                    "usn": "4NI24CI072"
+                },
+                {
+                    "name": "Aakarsh Kumar",
+                    "usn": "4NI24CS004"
+                },
+                {
+                    "name": "Sudhanshu Ranjan",
+                    "usn": "4NI24IS209"
+                },
+                {
+                    "name": "Tanish Sharma ",
+                    "usn": "4NI24CS230"
+                }
+            ],
+            "teamname": "ByteTheLie",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "National institute of engineering, North campus",
+            "problemStatement": "2",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743994142/submissions/smfz5hxj7pcajtlcoojl",
+            "createdAt": "2025-04-07T02:49:03.689Z"
+        },
+        {
+            "id": "johmXfTv4aH0PoLzhCBe",
+            "members": [
+                {
+                    "name": "Nishit prakash",
+                    "usn": "4NI24CI072"
+                },
+                {
+                    "name": "Aakarsh Kumar",
+                    "usn": "4NI24CS004"
+                },
+                {
+                    "name": "Sudhanshu Ranjan",
+                    "usn": "4NI24IS209"
+                },
+                {
+                    "name": "Tanish Sharma ",
+                    "usn": "4NI24CS230"
+                }
+            ],
+            "teamname": "ByteTheLie",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "National institute of engineering, North campus",
+            "problemStatement": "2",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743994130/submissions/ncangx5bukolcpqmfxix",
+            "createdAt": "2025-04-07T02:48:55.192Z"
+        },
+        {
+            "id": "d2m0ZzmbEBvftdVpEJxv",
+            "members": [
+                {
+                    "name": "Kasni Vivek",
+                    "usn": "4NI24CS094"
+                },
+                {
+                    "name": "Kaki Harshita",
+                    "usn": "4NI24CI055"
+                },
+                {
+                    "name": "Aayush Kumar",
+                    "usn": "4NI24CI003"
+                },
+                {
+                    "name": "Aadya Naveen",
+                    "usn": "4NI24CI002"
+                }
+            ],
+            "teamname": "Team AIronic",
+            "department": "Artificial Intelligence & Machine Learning",
+            "semester": "1",
+            "section": "A",
+            "college": "The National Institute Of Engineering, Mysuru",
+            "problemStatement": "A1",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743966219/submissions/jf3q1k7tw6fzcr8mxfbz",
+            "createdAt": "2025-04-06T19:03:42.110Z"
+        },
+        {
+            "id": "LHTRdLb7J4jJ2PZ4L2Y4",
+            "members": [
+                {
+                    "name": "Bhawana",
+                    "usn": "4NI23CS038"
+                },
+                {
+                    "name": "Saniya Kousar",
+                    "usn": "4NI23CI095"
+                }
+            ],
+            "teamname": "Groot",
+            "department": "Computer Science and Engineering",
+            "semester": "4",
+            "section": "A",
+            "college": "The national institute of engineering",
+            "problemStatement": "3",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743963233/submissions/lcc8kw8jefgdgqqcngwm",
+            "createdAt": "2025-04-06T18:13:55.399Z"
+        },
+        {
+            "id": "bk1IGOETVaD2Rue9JGzo",
+            "members": [
+                {
+                    "name": "Hari Priya R",
+                    "usn": "4NI24CS070"
+                },
+                {
+                    "name": "Chris Mariya",
+                    "usn": "4NI24CS050"
+                }
+            ],
+            "teamname": "Coffee and Code",
+            "department": "Computer Science and Engineering",
+            "semester": "2",
+            "section": "A",
+            "college": "The National Institute Of Engineering",
+            "problemStatement": "E3",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743962948/submissions/a6n6kq1h8teke9zlfapu",
+            "createdAt": "2025-04-06T18:09:10.010Z"
+        },
+        {
+            "id": "xMSOEcsuZstJcclxER6c",
+            "members": [
+                {
+                    "name": "Hari Priya R",
+                    "usn": "4NI24CS070"
+                },
+                {
+                    "name": "Chris Mariya",
+                    "usn": "4NI24CS050"
+                }
+            ],
+            "teamname": "Coffee and Code",
+            "department": "Computer Science and Engineering",
+            "semester": "2",
+            "section": "A",
+            "college": "The National Institute Of Engineering",
+            "problemStatement": "E3",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743962929/submissions/dbj1xunqregiysj3tj8u",
+            "createdAt": "2025-04-06T18:08:51.356Z"
+        },
+        {
+            "id": "o1IPZd7rEueU9RxIM1eO",
+            "members": [
+                {
+                    "name": "Pragathi P",
+                    "usn": "4NI24IS130"
+                },
+                {
+                    "name": "Prateeksha Joshi",
+                    "usn": "4NI24IS140"
+                },
+                {
+                    "name": "Pannaga SV",
+                    "usn": "4NI24IS125"
+                }
+            ],
+            "teamname": "TechTitans",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "B",
+            "college": "NIE",
+            "problemStatement": "S3",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743961696/submissions/sfgkba0gu9lhvbgh0cia",
+            "createdAt": "2025-04-06T17:48:20.609Z"
+        },
+        {
+            "id": "imHAjFNmqtbE4tJrGwcu",
+            "members": [
+                {
+                    "name": "Dhaval Kothari",
+                    "usn": "4NI24CS055"
+                },
+                {
+                    "name": "Prajjwal Sahu ",
+                    "usn": "4NI24CS150"
+                },
+                {
+                    "name": "Shashwat Prasad",
+                    "usn": "4NI24CS098"
+                },
+                {
+                    "name": "Shaswat Shrestha",
+                    "usn": "4NI24CS195"
+                }
+            ],
+            "teamname": "Chain Guardians",
+            "department": "Computer Science and Engineering",
+            "semester": "2",
+            "section": "A",
+            "college": "The National Institute of Engineering",
+            "problemStatement": "3",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743958644/submissions/dvezaf9xh8q47hm4yppj",
+            "createdAt": "2025-04-06T16:57:26.813Z"
+        },
+        {
+            "id": "ErBJho6JNshBhVriLjiE",
+            "members": [
+                {
+                    "name": "Anusha.K.M.",
+                    "usn": "4NI24IS020"
+                },
+                {
+                    "name": "Maheswari. S.",
+                    "usn": "4NI24IS097"
+                }
+            ],
+            "teamname": "Talent Trackers",
+            "department": "Information Science and Engineering",
+            "semester": "1",
+            "section": "D",
+            "college": "The National Institute Of Engineering ",
+            "problemStatement": "1",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743957252/submissions/jliku5kozrjgtx0kxk7k",
+            "createdAt": "2025-04-06T16:34:15.036Z"
+        },
+        {
+            "id": "qQpUpQUlmYxAbsKBK4FE",
+            "members": [
+                {
+                    "name": "Lokajna dv ",
+                    "usn": "4NI24CI060"
+                },
+                {
+                    "name": "Pavan kumar km",
+                    "usn": "4NI24CI075"
+                }
+            ],
+            "teamname": "Coding bro’s",
+            "department": "Artificial Intelligence & Machine Learning",
+            "semester": "2",
+            "section": "A",
+            "college": "National institute of engineering ",
+            "problemStatement": "A1",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743954465/submissions/r0mefvkxyogl9qhiljfv",
+            "createdAt": "2025-04-06T15:47:47.722Z"
+        },
+        {
+            "id": "8ONlLbrtyuesncqcqGSg",
+            "members": [
+                {
+                    "name": "Lokajna dv ",
+                    "usn": "4NI24CI060"
+                },
+                {
+                    "name": "Pavan kumar km",
+                    "usn": "4NI24CI075"
+                }
+            ],
+            "teamname": "Coding bro’s",
+            "department": "Artificial Intelligence & Machine Learning",
+            "semester": "2",
+            "section": "A",
+            "college": "National institute of engineering ",
+            "problemStatement": "1",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743954396/submissions/gvb64tpyisijkuzg0txx",
+            "createdAt": "2025-04-06T15:46:37.642Z"
+        },
+        {
+            "id": "4KPKOPKW2mxY9Bv7BWM3",
+            "members": [
+                {
+                    "name": "Tanmay Pathak",
+                    "usn": "4NI24IS219"
+                },
+                {
+                    "name": "Shankarshan Thakur ",
+                    "usn": "4NI24IS182"
+                },
+                {
+                    "name": "Utkarsh Aryan",
+                    "usn": "4NI24IS223"
+                },
+                {
+                    "name": "Sreerangan Sreeraman",
+                    "usn": "4NI24IS204"
+                }
+            ],
+            "teamname": "Team TrustVibe",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "C",
+            "college": "NIE, Mysore",
+            "problemStatement": "A2",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743953350/submissions/uvrex4jjsghutswbzuw5",
+            "createdAt": "2025-04-06T15:29:11.450Z"
+        },
+        {
+            "id": "f8qvk6lmIJMwWTHOTvBD",
+            "members": [
+                {
+                    "name": "Tanmay Pathak",
+                    "usn": "4NI24IS219"
+                },
+                {
+                    "name": "Shankarshan Thakur ",
+                    "usn": "4NI24IS182"
+                },
+                {
+                    "name": "Utkarsh Aryan",
+                    "usn": "4NI24IS223"
+                },
+                {
+                    "name": "Sreerangan Sreeraman",
+                    "usn": "4NI24IS204"
+                }
+            ],
+            "teamname": "Team TrustVibe",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "C",
+            "college": "NIE, Mysore",
+            "problemStatement": "1",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743953294/submissions/sujmvw5zcutqz533yvpv",
+            "createdAt": "2025-04-06T15:28:15.383Z"
+        },
+        {
+            "id": "HBTuQZ5AV6ChYRaLtstl",
+            "members": [
+                {
+                    "name": "APOORVA R",
+                    "usn": "4NI24EE010"
+                },
+                {
+                    "name": "ANANYA R NAYAK",
+                    "usn": "4NI24EC014"
+                },
+                {
+                    "name": "ROHIT V HEGDE",
+                    "usn": "4NI24EE086"
+                }
+            ],
+            "teamname": "ORBIT Ops",
+            "department": "Electrical Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "national institute of engineering",
+            "problemStatement": "4.smart city",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743953258/submissions/j07of1ucnm50poayhrnl",
+            "createdAt": "2025-04-06T15:27:40.688Z"
+        },
+        {
+            "id": "A4KHYrAQgcvgp0C8XwcI",
+            "members": [
+                {
+                    "name": "APOORVA R",
+                    "usn": "4NI24EE010"
+                },
+                {
+                    "name": "ANANYA R NAYAK",
+                    "usn": "4NI24EC014"
+                },
+                {
+                    "name": "ROHIT V HEGDE",
+                    "usn": "4NI24EE086"
+                }
+            ],
+            "teamname": "ORBIT Ops",
+            "department": "Electrical Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "national institute of engineering",
+            "problemStatement": "4.smart city",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743953205/submissions/h070ddcoxn3yopgamcnk",
+            "createdAt": "2025-04-06T15:26:48.134Z"
+        },
+        {
+            "id": "EWAJkwpRRlsvnJBhg0XU",
+            "members": [
+                {
+                    "name": "Sahana P",
+                    "usn": "4NI23IS176"
+                },
+                {
+                    "name": "P Supriya",
+                    "usn": "4NI23IS134"
+                },
+                {
+                    "name": "Rashmi N",
+                    "usn": "4NI23IS163"
+                },
+                {
+                    "name": "Rachana CN",
+                    "usn": "4NI23IS155"
+                }
+            ],
+            "teamname": "Smart Fixers",
+            "department": "Information Science and Engineering",
+            "semester": "4",
+            "section": "C",
+            "college": "The National Institute of engineering Mysuru.",
+            "problemStatement": "S2",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743950148/submissions/impnsvqrwmsobkues3pa",
+            "createdAt": "2025-04-06T14:35:50.037Z"
+        },
+        {
+            "id": "mK4WGDim8ak3CVnqSm3F",
+            "members": [
+                {
+                    "name": "Shivam Anand",
+                    "usn": "4NI24CS198"
+                },
+                {
+                    "name": "Saaim Khan",
+                    "usn": "4NI24CS180"
+                },
+                {
+                    "name": "Ravitej T",
+                    "usn": "4NI24CS172"
+                },
+                {
+                    "name": "Shivam Kumar",
+                    "usn": "4NI24CS199"
+                }
+            ],
+            "teamname": "Codeblooded",
+            "department": "Computer Science and Engineering",
+            "semester": "2",
+            "section": "C",
+            "college": "National Institute of Engineering ",
+            "problemStatement": "A2",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743948896/submissions/jigqxb0rznyjw60rrfcp",
+            "createdAt": "2025-04-06T14:14:57.437Z"
+        },
+        {
+            "id": "di985ZjFcbDmrSawQulg",
+            "members": [
+                {
+                    "name": "Shivam Anand",
+                    "usn": "4NI24CS198"
+                },
+                {
+                    "name": "Saaim Khan",
+                    "usn": "4NI24CS180"
+                },
+                {
+                    "name": "Ravitej T",
+                    "usn": "4NI24CS172"
+                },
+                {
+                    "name": "Shivam Kumar",
+                    "usn": "4NI24CS199"
+                }
+            ],
+            "teamname": "Codeblooded",
+            "department": "Computer Science and Engineering",
+            "semester": "2",
+            "section": "C",
+            "college": "National Institute of Engineering ",
+            "problemStatement": "A2",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743948880/submissions/pc5bdslmy3yfi9h9m8fi",
+            "createdAt": "2025-04-06T14:14:42.064Z"
+        },
+        {
+            "id": "vu2znNvK3NS9CZbIXDMq",
+            "members": [
+                {
+                    "name": "Harshitha L",
+                    "usn": "4NI23CS064"
+                },
+                {
+                    "name": "Prarthana M",
+                    "usn": "4NI23IS146"
+                },
+                {
+                    "name": "Kripa Mehta Jain",
+                    "usn": "4NI23CS085"
+                },
+                {
+                    "name": "Inchara A B",
+                    "usn": "4NI23CS069"
+                }
+            ],
+            "teamname": "Tech Titans",
+            "department": "Computer Science and Engineering",
+            "semester": "4",
+            "section": "B",
+            "college": "The National institute of Engineering ",
+            "problemStatement": "S3",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743945362/submissions/nfwbxek9g9o90rrruel1",
+            "createdAt": "2025-04-06T13:16:05.156Z"
+        },
+        {
+            "id": "b8uMu9gOBU9JcLvwgsHC",
+            "members": [
+                {
+                    "name": "SWAPNIL JHA",
+                    "usn": "4NI24CS227"
+                },
+                {
+                    "name": "PRASANN PRATIK",
+                    "usn": "4NI24IS138"
+                },
+                {
+                    "name": "APURV NANDI ",
+                    "usn": "4NI24CI018"
+                }
+            ],
+            "teamname": "MEGA BYTE",
+            "department": "Computer Science and Engineering",
+            "semester": "2",
+            "section": "D",
+            "college": "NATIONAL INSTITUTE OF ENGINEERING, NORTH ",
+            "problemStatement": "E2-THE DISCOUNT THAT DISSAPEARED",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743924736/submissions/yl9fkbyxkjwed15otxcn",
+            "createdAt": "2025-04-06T07:32:18.668Z"
+        },
+        {
+            "id": "NujoRlBoJPWMVEPolY0V",
+            "members": [
+                {
+                    "name": "Varsha .S",
+                    "usn": "4NI24CI120"
+                },
+                {
+                    "name": "Amrutha . S",
+                    "usn": "4NI24CI013"
+                }
+            ],
+            "teamname": "Iconic Ideators",
+            "department": "Computer Science and Engineering",
+            "semester": "1",
+            "section": "A",
+            "college": "The national institute of engineering, Mysuru",
+            "problemStatement": "Smart cities 2",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743921142/submissions/tznpeoazw6namfvydhb4",
+            "createdAt": "2025-04-06T06:32:25.010Z"
+        },
+        {
+            "id": "yp0qTei98K7Rk7yxmC5m",
+            "members": [
+                {
+                    "name": "Pranith C Gowda ",
+                    "usn": "4NI24IS136"
+                },
+                {
+                    "name": "Kumuda V ",
+                    "usn": "4NI24IS089"
+                },
+                {
+                    "name": "Likith Singh S",
+                    "usn": "4NI24IS092"
+                },
+                {
+                    "name": "Palishetty Parnika ",
+                    "usn": "4NI24IS122"
+                }
+            ],
+            "teamname": "Nyte Byte Syndicate",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "B",
+            "college": "The National Institute of Engineering,North Campus",
+            "problemStatement": "Smart Cities- \" The Streetlights that never sleeps\"",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743871235/submissions/nz99vbf6dg3cmobgh9jr",
+            "createdAt": "2025-04-05T16:40:36.270Z"
+        },
+        {
+            "id": "6wIjyujxx7OPD2Yja2Fh",
+            "members": [
+                {
+                    "name": "Pranith C Gowda ",
+                    "usn": "4NI24IS136"
+                },
+                {
+                    "name": "Kumuda V ",
+                    "usn": "4NI24IS089"
+                },
+                {
+                    "name": "Likith Singh S",
+                    "usn": "4NI24IS092"
+                },
+                {
+                    "name": "Palishetty Parnika ",
+                    "usn": "4NI24IS122"
+                }
+            ],
+            "teamname": "Nyte Byte Syndicate",
+            "department": "Information Science and Engineering",
+            "semester": "2",
+            "section": "B",
+            "college": "The National Institute of Engineering,North Campus",
+            "problemStatement": "Smart Cities- \" The Streetlights that never sleeps\"",
+            "pptUrl": "https://res.cloudinary.com/dgs6e6ksv/raw/upload/v1743871202/submissions/ugndfmzxzmvmskk7qxcn",
+            "createdAt": "2025-04-05T16:40:04.866Z"
+        }
+    ]
+}
